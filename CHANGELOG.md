@@ -1,5 +1,58 @@
 # Changelog — Minify
 
+## 0.1.0-beta.9 — 1 January 2027
+
+Fixes from the beta.8 phone test (screenshots 21:56-21:59 WITA):
+- Simple Spotify-style Next-up queue (one next track, expandable); giant
+  arrow/close pills removed.
+- Playback gateway rebuilt: VISIONOS InnerTube client first (no PO token,
+  direct URLs), then ANDROID_VR, on-device extractor, public fallbacks —
+  raced in parallel with an anti-stuck watchdog and next-track prefetch.
+  "Loading stream" wording removed.
+- HD cover art (maxres with fallback); lyrics now overlay inside the cover
+  (tap cover), active line fades/slides like Spotify.
+- Liked Songs customization (name, cover colour, icon); new Customize menu
+  (logo background, accent/font colour, app/player/lyrics backgrounds,
+  23 bundled fonts); own About, Sources and Storage menus with plain
+  explanations; SHA/technical text removed from About.
+- Song menu is now a rounded iOS-style spring pop-up with pill items;
+  press animations across rows.
+- Discover Weekly prefetched with local-collection fallback so shelves
+  never render empty.
+- 12,214,786 bytes (11.6 MiB), Android 5.0+, same certificate; installs
+  over beta.8. Not yet phone-verified.
+
+## 0.1.0-beta.8 — 1 January 2027
+
+- Bloomee-inspired features (concepts only, clean-room): Charts
+  (Top Indonesia / Global Top / Trending), recommendation algorithm from
+  real play counts + recency + likes + artist affinity with diversity cap
+  and seeded Discover Weekly / Daily Mix, On Repeat by actual play count,
+  search suggestions, playlist pinning + reorder, queue reorder/remove/
+  dedupe + queue restore, bulk playlist download, Smart Replace for dead
+  playlist tracks, lyrics offset per song, crossfade, skip silence,
+  built-in equalizer presets, repeat off/all/one, shuffle bag, sleep
+  timer end-of-track, autoplay radio toggle, full backup/restore JSON,
+  listening history/stats page, real cache clear + cache limit applied.
+- APK: 11,001,538 bytes (10.5 MiB), Android 5.0+, universal,
+  SHA-256 2cb41e66b8b55716a386ec4a138b3e18f104ea39f49c073f4f84207d64f55761.
+  Same certificate as beta.2-beta.7; installs over beta.7.
+- Not yet verified on a real phone.
+
+## 0.1.0-beta.6 — 1 January 2027
+
+- Music-source extension is now mandatory on first launch / first online
+  play, with a short in-app guide (declarative manifest, no third-party code).
+- Fixed beta.5 crash-on-open: that build was missing library/desugar dex
+  files; beta.6 ships the complete dex set again, plus a crash-recovery
+  screen that clears corrupted app data instead of crash-looping.
+- Signed v1+v2+v3 with the original developer certificate
+  (CN=Reika, O=Minify, C=ID; SHA-256
+  b580eed43292f22a6728b6112754cc5d278a96ed045b89c78f0b3ddbe99362a9).
+  Play Protect warnings on sideloaded installs are expected until Minify
+  is published through Google Play Console.
+- APK: 10,345,044 bytes (9.9 MiB), Android 5.0+, universal.
+
 All notable changes to Minify (`com.reikakaeshi.minify`) are recorded
 in this file.
 
