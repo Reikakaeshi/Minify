@@ -1,6 +1,6 @@
 # Changelog — Minify
 
-## 0.1.0-beta.10 — 1 January 2027
+## 0.1.0-beta.11 — 1 January 2027
 
 - Plugin system replaces the old "extension": download at least 3 plugins on
   first run (ytmusic + ytvideo + lrcnet recommended); 12 declarative plugin

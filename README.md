@@ -9,20 +9,20 @@
 <p align="center"><strong>An Android music player designed to be personal and customizable section by section.</strong></p>
 
 <p align="center">
-  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.10</code> · Android 5.0+ · universal APK · GPL-3.0
+  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.11</code> · Android 5.0+ · universal APK · GPL-3.0
 </p>
 
-> ⚠️ **Current status: `0.1.0-beta.10` has been built, but it has not yet
+> ⚠️ **Current status: `0.1.0-beta.11` has been built, but it has not yet
 > been tested on a phone.** Treat it as an early test build, not a stable
 > release. Some songs may fail to play because of YouTube PO-token
 > requirements on certain tracks/instances (see Known Limitations).
 >
-> **Download:** there is **no GitHub release asset yet** — the beta.10 APK
+> **Download:** there is **no GitHub release asset yet** — the beta.11 APK
 > is currently shared as an attachment in chat, and publishing it as a
 > GitHub release is still pending. Do not download files claiming to be
 > Minify from unofficial sources.
 >
-> **Upgrading:** beta.10 is signed with the same key as beta.2/beta.3 and installs
+> **Upgrading:** beta.11 is signed with the same key as beta.2/beta.3 and installs
 > over them; if `0.1.0-beta.1` is installed, **uninstall beta.1
 > first**.
 >
@@ -32,12 +32,12 @@
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Version | `0.1.0-beta.10` |
+| Version | `0.1.0-beta.11` |
 | Package name | `com.reikakaeshi.minify` |
 | Minimum Android version | Android 5.0 (Lollipop) and above |
 | APK variant | Universal (single APK, no per-architecture split) |
-| APK size | 12,075,938 bytes (11.5 MiB) |
-| APK SHA-256 | `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca` |
+| APK size | 12,178,415 bytes (11.6 MiB) |
+| APK SHA-256 | `2f21d3d1ae0784642602bad563a608004e4fb7a6b527560f36c085b12a22e056` |
 | Project creation date | January 1, 2027 |
 | License | GNU General Public License v3.0 (GPL-3.0) — full text in [`LICENSE`](LICENSE), attribution in [`NOTICE`](NOTICE) |
 | Developer | Reika |
@@ -51,14 +51,14 @@ running application. The final appearance may change during development.
 |---|---|
 | ![Minify design v7, sheet 1](docs/assets/design-v7-1.svg) | ![Minify design v7, sheet 2](docs/assets/design-v7-2.svg) |
 
-Once beta.10 has been tested on a phone, these placeholders are planned
+Once beta.11 has been tested on a phone, these placeholders are planned
 to be replaced with real screenshots.
 
 ## Features in Beta.4
 
 The feature map and its honest status are documented in
 [`docs/FEATURES.md`](docs/FEATURES.md). The following are implemented in
-the beta.10 build, but **none of them has been verified on a real phone
+the beta.11 build, but **none of them has been verified on a real phone
 yet**, so "implemented" must not be read as "proven to work on your
 device":
 
@@ -107,7 +107,7 @@ device":
   requires a PO token for certain tracks/clients; when an instance
   cannot satisfy that requirement, affected songs will fail even though
   search and other songs work. This is a known, honest limitation of
-  beta.10, not a guarantee that every track plays.
+  beta.11, not a guarantee that every track plays.
 - **No GitHub release yet.** The APK is shared as a chat attachment for
   now; a GitHub release asset is pending, so there is no official
   download link in this repository yet.
@@ -118,25 +118,25 @@ device":
 
 1. Beta.4 installs over beta.2/beta.3 (same signing key). If
    `0.1.0-beta.1` is installed, **uninstall it first**.
-2. Get the beta.10 APK from the chat attachment shared by the developer
+2. Get the beta.11 APK from the chat attachment shared by the developer
    (GitHub release pending — there is no official download link yet).
 3. Optionally verify the file before installing: it should be
-   **12,075,938 bytes (11.5 MiB)** with SHA-256
-   `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca`.
+   **12,178,415 bytes (11.6 MiB)** with SHA-256
+   `2f21d3d1ae0784642602bad563a608004e4fb7a6b527560f36c085b12a22e056`.
 4. Install it on a device running **Android 5.0 or above**. The APK is
    universal, so there is no architecture variant to choose.
 
-Because beta.10 has not yet been tested on a phone, please report what
+Because beta.11 has not yet been tested on a phone, please report what
 actually happens on your device (Android version, device model, and the
 exact error or screenshot) instead of assuming a feature works.
 
 ## APK Size
 
-Measured from the actual beta.10 build:
+Measured from the actual beta.11 build:
 
 | Variant | Size | SHA-256 |
 |---|---|---|
-| Universal (`0.1.0-beta.10`) | 12,075,938 bytes (11.5 MiB) | `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca` |
+| Universal (`0.1.0-beta.11`) | 12,178,415 bytes (11.6 MiB) | `2f21d3d1ae0784642602bad563a608004e4fb7a6b527560f36c085b12a22e056` |
 
 ## Building
 
@@ -168,7 +168,7 @@ Never commit a keystore, password, or any credential to the repository.
 
 The roadmap is a direction, not a schedule or a release promise:
 
-1. Test beta.10 on a real phone: install (over beta.2/beta.3; uninstall beta.1 first),
+1. Test beta.11 on a real phone: install (over beta.2/beta.3; uninstall beta.1 first),
    search, streaming, video, LRCLIB lyrics sync, download, import,
    background playback, and per-section customization.
 2. Reduce PO-token playback failures and make failure messages honest

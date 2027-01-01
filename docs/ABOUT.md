@@ -9,17 +9,17 @@ contacted domains for every release — not a proven absolute claim.
 
 The name "Minify" reflects its intent — to shrink away what is not
 needed and keep what matters: the music, the lyrics, and the feeling of
-ownership. The measured beta.10 APK is 11,001,538 bytes (10.5 MiB); audio
+ownership. The measured beta.11 APK is 11,001,538 bytes (10.5 MiB); audio
 quality and bitrate depend on the source and are not promised
 (including no promise of 320 kbps).
 
-> **Current status: `0.1.0-beta.10` has been built and measured, but it
+> **Current status: `0.1.0-beta.11` has been built and measured, but it
 > has not yet been tested on a phone.** Treat it as an early test
 > build, not a stable release. There is **no GitHub release asset
-> yet** — the beta.10 APK is currently shared as an attachment in chat,
+> yet** — the beta.11 APK is currently shared as an attachment in chat,
 > and publishing it as a GitHub release is still pending. Do not
 > download files claiming to be Minify from unofficial sources. If
-> `0.1.0-beta.1` is installed, **uninstall beta.1 first**; beta.10 installs over
+> `0.1.0-beta.1` is installed, **uninstall beta.1 first**; beta.11 installs over
 > beta.2/beta.3. Some songs may fail to play because of YouTube PO-token
 > requirements on certain tracks/instances.
 
@@ -28,7 +28,7 @@ quality and bitrate depend on the source and are not promised
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Version | `0.1.0-beta.10` |
+| Version | `0.1.0-beta.11` |
 | Package name | `com.reikakaeshi.minify` |
 | Minimum Android version | Android 5.0 (Lollipop) and above |
 | APK variant | Universal (single APK, no per-architecture split) |
@@ -45,7 +45,7 @@ of the running application.
 
 ## What Beta.4 Implements
 
-The following are implemented in the beta.10 build, but **none of them
+The following are implemented in the beta.11 build, but **none of them
 has been verified on a real phone yet**, so "implemented" must not be
 read as "proven to work on your device". The full feature map and its
 honest status are in [`FEATURES.md`](FEATURES.md):
@@ -91,7 +91,7 @@ Minify starts from a desire for a music player that:
   their own privacy policies.
 - **Is personal** — albums, playlists, and the appearance of each
   section of the app can be adjusted by the user.
-- **Considers older devices** — beta.10 targets Android 5.0 and above
+- **Considers older devices** — beta.11 targets Android 5.0 and above
   as a universal APK, but this still needs confirmation through
   on-device testing.
 - **Is open** — released under GPL-3.0 so its source code can be
