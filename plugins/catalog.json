@@ -1,0 +1,104 @@
+{
+ "schema_version": "1.0",
+ "name": "Minify Plugins",
+ "description": "Declarative plugin manifests for Minify by Reika",
+ "plugin_count": 12,
+ "plugins": [
+  {
+   "id": "content-resolver.minify.ytmusic",
+   "name": "ytmusic",
+   "version": "6",
+   "type": "content-resolver",
+   "description": "Music streaming powered by YouTube Music \u2014 cari, album, artis, playlist & putar lagu.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/ytmusic.json"
+  },
+  {
+   "id": "content-resolver.minify.ytvideo",
+   "name": "ytvideo",
+   "version": "5",
+   "type": "content-resolver",
+   "description": "Resolve YouTube video content \u2014 putar video & cadangan stream.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/ytvideo.json"
+  },
+  {
+   "id": "lyrics-provider.minify.lrcnet",
+   "name": "lrcnet",
+   "version": "1",
+   "type": "lyrics-provider",
+   "description": "Lirik sinkron LRCLIB mengikuti lagu.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/lrcnet.json"
+  },
+  {
+   "id": "chart-provider.minify.billboard",
+   "name": "billboard",
+   "version": "1",
+   "type": "chart-provider",
+   "description": "Charts & trending shelves.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/billboard.json"
+  },
+  {
+   "id": "search-suggestion-provider.minify.ytmusic-search-suggestion",
+   "name": "ytmusic-search-suggestion",
+   "version": "1",
+   "type": "search-suggestion-provider",
+   "description": "Saran pencarian saat mengetik.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/ytmusic-search-suggestion.json"
+  },
+  {
+   "id": "search-suggestion-provider.minify.itunes-search-suggestions",
+   "name": "itunes-search-suggestions",
+   "version": "1",
+   "type": "search-suggestion-provider",
+   "description": "Saran pencarian katalog iTunes.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/itunes-search-suggestions.json"
+  },
+  {
+   "id": "search-suggestion-provider.minify.musicbrainz-suggestions",
+   "name": "musicbrainz-suggestions",
+   "version": "1",
+   "type": "search-suggestion-provider",
+   "description": "Saran pencarian MusicBrainz.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/musicbrainz-suggestions.json"
+  },
+  {
+   "id": "content-importer.minify.spotify-importer",
+   "name": "spotify-importer",
+   "version": "4",
+   "type": "content-importer",
+   "description": "Import playlist Spotify (metadata, putar via resolver).",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/spotify-importer.json"
+  },
+  {
+   "id": "content-importer.minify.apple-music-importer",
+   "name": "apple-music-importer",
+   "version": "1",
+   "type": "content-importer",
+   "description": "Import playlist Apple Music.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/apple-music-importer.json"
+  },
+  {
+   "id": "content-importer.minify.ytmusic-importer",
+   "name": "ytmusic-importer",
+   "version": "1",
+   "type": "content-importer",
+   "description": "Import playlist YouTube Music / ViMusic.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/ytmusic-importer.json"
+  },
+  {
+   "id": "content-importer.minify.jiosaavn-importer",
+   "name": "jiosaavn-importer",
+   "version": "1",
+   "type": "content-importer",
+   "description": "Import playlist JioSaavn.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/jiosaavn-importer.json"
+  },
+  {
+   "id": "content-resolver.minify.jisaavn",
+   "name": "jisaavn",
+   "version": "2",
+   "type": "content-resolver",
+   "description": "JioSaavn content provider.",
+   "download_url": "https://raw.githubusercontent.com/Reikakaeshi/Minify/main/plugins/jisaavn.json"
+  }
+ ]
+}

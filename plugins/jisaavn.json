@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "content-resolver.minify.jisaavn",
+ "name": "jisaavn",
+ "version": "2",
+ "type": "content-resolver",
+ "description": "JioSaavn content provider.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

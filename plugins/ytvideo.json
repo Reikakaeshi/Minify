@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "content-resolver.minify.ytvideo",
+ "name": "ytvideo",
+ "version": "5",
+ "type": "content-resolver",
+ "description": "Resolve YouTube video content \u2014 putar video & cadangan stream.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

@@ -1,5 +1,24 @@
 # Changelog — Minify
 
+## 0.1.0-beta.10 — 1 January 2027
+
+- Plugin system replaces the old "extension": download at least 3 plugins on
+  first run (ytmusic + ytvideo + lrcnet recommended); 12 declarative plugin
+  manifests in `plugins/` (content-resolver, lyrics-provider, chart-provider,
+  search-suggestion-provider, content-importer), clean-room concepts.
+- Plugin menu: Discover Source (Automatic / ytmusic / ytvideo) and Resolver
+  Priority, like Bloomee's Plugin Defaults.
+- Search redesigned: All / Track / Album / Artist / Playlist chips and a
+  Sources card (ytmusic / ytvideo).
+- YouTube Music InnerTube search gateway raced against fallbacks; optional
+  custom gateway (e.g. your own WA-bot API) in Settings > Sumber & Gateway.
+- Settings split into separate menus: Plugin, Customize, Playback, Sources &
+  Gateway, Storage, Backup & Restore, About.
+- Unused files removed; APK is smaller than beta.9.
+- 12,075,938 bytes (11.5 MiB), Android 5.0+, same certificate; installs
+  over beta.9. Not yet phone-verified.
+
+
 ## 0.1.0-beta.9 — 1 January 2027
 
 Fixes from the beta.8 phone test (screenshots 21:56-21:59 WITA):

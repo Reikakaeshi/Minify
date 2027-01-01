@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "content-resolver.minify.ytmusic",
+ "name": "ytmusic",
+ "version": "6",
+ "type": "content-resolver",
+ "description": "Music streaming powered by YouTube Music \u2014 cari, album, artis, playlist & putar lagu.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

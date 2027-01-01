@@ -9,20 +9,20 @@
 <p align="center"><strong>An Android music player designed to be personal and customizable section by section.</strong></p>
 
 <p align="center">
-  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.9</code> · Android 5.0+ · universal APK · GPL-3.0
+  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.10</code> · Android 5.0+ · universal APK · GPL-3.0
 </p>
 
-> ⚠️ **Current status: `0.1.0-beta.9` has been built, but it has not yet
+> ⚠️ **Current status: `0.1.0-beta.10` has been built, but it has not yet
 > been tested on a phone.** Treat it as an early test build, not a stable
 > release. Some songs may fail to play because of YouTube PO-token
 > requirements on certain tracks/instances (see Known Limitations).
 >
-> **Download:** there is **no GitHub release asset yet** — the beta.9 APK
+> **Download:** there is **no GitHub release asset yet** — the beta.10 APK
 > is currently shared as an attachment in chat, and publishing it as a
 > GitHub release is still pending. Do not download files claiming to be
 > Minify from unofficial sources.
 >
-> **Upgrading:** beta.9 is signed with the same key as beta.2/beta.3 and installs
+> **Upgrading:** beta.10 is signed with the same key as beta.2/beta.3 and installs
 > over them; if `0.1.0-beta.1` is installed, **uninstall beta.1
 > first**.
 >
@@ -32,12 +32,12 @@
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Version | `0.1.0-beta.9` |
+| Version | `0.1.0-beta.10` |
 | Package name | `com.reikakaeshi.minify` |
 | Minimum Android version | Android 5.0 (Lollipop) and above |
 | APK variant | Universal (single APK, no per-architecture split) |
-| APK size | 12,214,786 bytes (11.6 MiB) |
-| APK SHA-256 | `f441621ca88881ef2237d3d236cf718ede944f6dbe97c87d05228fd990a04a46` |
+| APK size | 12,075,938 bytes (11.5 MiB) |
+| APK SHA-256 | `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca` |
 | Project creation date | January 1, 2027 |
 | License | GNU General Public License v3.0 (GPL-3.0) — full text in [`LICENSE`](LICENSE), attribution in [`NOTICE`](NOTICE) |
 | Developer | Reika |
@@ -51,14 +51,14 @@ running application. The final appearance may change during development.
 |---|---|
 | ![Minify design v7, sheet 1](docs/assets/design-v7-1.svg) | ![Minify design v7, sheet 2](docs/assets/design-v7-2.svg) |
 
-Once beta.9 has been tested on a phone, these placeholders are planned
+Once beta.10 has been tested on a phone, these placeholders are planned
 to be replaced with real screenshots.
 
 ## Features in Beta.4
 
 The feature map and its honest status are documented in
 [`docs/FEATURES.md`](docs/FEATURES.md). The following are implemented in
-the beta.9 build, but **none of them has been verified on a real phone
+the beta.10 build, but **none of them has been verified on a real phone
 yet**, so "implemented" must not be read as "proven to work on your
 device":
 
@@ -107,7 +107,7 @@ device":
   requires a PO token for certain tracks/clients; when an instance
   cannot satisfy that requirement, affected songs will fail even though
   search and other songs work. This is a known, honest limitation of
-  beta.9, not a guarantee that every track plays.
+  beta.10, not a guarantee that every track plays.
 - **No GitHub release yet.** The APK is shared as a chat attachment for
   now; a GitHub release asset is pending, so there is no official
   download link in this repository yet.
@@ -118,25 +118,25 @@ device":
 
 1. Beta.4 installs over beta.2/beta.3 (same signing key). If
    `0.1.0-beta.1` is installed, **uninstall it first**.
-2. Get the beta.9 APK from the chat attachment shared by the developer
+2. Get the beta.10 APK from the chat attachment shared by the developer
    (GitHub release pending — there is no official download link yet).
 3. Optionally verify the file before installing: it should be
-   **12,214,786 bytes (11.6 MiB)** with SHA-256
-   `f441621ca88881ef2237d3d236cf718ede944f6dbe97c87d05228fd990a04a46`.
+   **12,075,938 bytes (11.5 MiB)** with SHA-256
+   `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca`.
 4. Install it on a device running **Android 5.0 or above**. The APK is
    universal, so there is no architecture variant to choose.
 
-Because beta.9 has not yet been tested on a phone, please report what
+Because beta.10 has not yet been tested on a phone, please report what
 actually happens on your device (Android version, device model, and the
 exact error or screenshot) instead of assuming a feature works.
 
 ## APK Size
 
-Measured from the actual beta.9 build:
+Measured from the actual beta.10 build:
 
 | Variant | Size | SHA-256 |
 |---|---|---|
-| Universal (`0.1.0-beta.9`) | 12,214,786 bytes (11.6 MiB) | `f441621ca88881ef2237d3d236cf718ede944f6dbe97c87d05228fd990a04a46` |
+| Universal (`0.1.0-beta.10`) | 12,075,938 bytes (11.5 MiB) | `7d9d241f27d22f7db12ec96d937b4e247e0e674b19fa4ec15d49827d914f90ca` |
 
 ## Building
 
@@ -168,7 +168,7 @@ Never commit a keystore, password, or any credential to the repository.
 
 The roadmap is a direction, not a schedule or a release promise:
 
-1. Test beta.9 on a real phone: install (over beta.2/beta.3; uninstall beta.1 first),
+1. Test beta.10 on a real phone: install (over beta.2/beta.3; uninstall beta.1 first),
    search, streaming, video, LRCLIB lyrics sync, download, import,
    background playback, and per-section customization.
 2. Reduce PO-token playback failures and make failure messages honest
@@ -222,3 +222,7 @@ accordance with GPL-3.0.
 - [`CHANGELOG.md`](CHANGELOG.md) — changes by version.
 - [`LICENSE`](LICENSE) — full GPL-3.0 text.
 - [`NOTICE`](NOTICE) — attribution and license notice.
+
+## Plugins
+
+Minify's online sources are plugins (not an add-on extension): download at least 3 on first run (recommended `ytmusic` + `ytvideo` + `lrcnet`). Twelve declarative plugin manifests live in [`plugins/`](plugins/catalog.json) — content resolvers, lyrics, charts, search suggestions and importers. Manifests are data only; the gateway runs inside Minify. Search offers All / Track / Album / Artist / Playlist with selectable Sources (ytmusic / ytvideo), and Settings > Plugin has Discover Source + Resolver Priority.

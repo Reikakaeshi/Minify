@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "lyrics-provider.minify.lrcnet",
+ "name": "lrcnet",
+ "version": "1",
+ "type": "lyrics-provider",
+ "description": "Lirik sinkron LRCLIB mengikuti lagu.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

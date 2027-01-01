@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "search-suggestion-provider.minify.ytmusic-search-suggestion",
+ "name": "ytmusic-search-suggestion",
+ "version": "1",
+ "type": "search-suggestion-provider",
+ "description": "Saran pencarian saat mengetik.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "chart-provider.minify.billboard",
+ "name": "billboard",
+ "version": "1",
+ "type": "chart-provider",
+ "description": "Charts & trending shelves.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}

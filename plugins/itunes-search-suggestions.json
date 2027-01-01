@@ -1,0 +1,15 @@
+{
+ "manifest_version": "1.0",
+ "id": "search-suggestion-provider.minify.itunes-search-suggestions",
+ "name": "itunes-search-suggestions",
+ "version": "1",
+ "type": "search-suggestion-provider",
+ "description": "Saran pencarian katalog iTunes.",
+ "publisher": {
+  "name": "Reika",
+  "contact": "reikakaeshi@gmail.com",
+  "url": "https://github.com/Reikakaeshi/Minify"
+ },
+ "declarative": true,
+ "note": "Minify clean-room declarative plugin manifest. No executable code; gateway runs in Minify."
+}
