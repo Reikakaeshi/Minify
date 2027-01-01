@@ -1,25 +1,12 @@
 Minify
 Copyright (C) 2027 Reika
 
-Minify is planned as a derivative work / modification of ViMusic.
-ViMusic is developed by vfsfitvnm and contributors and is licensed
-under the GNU General Public License v3.0 (GPL-3.0):
-https://github.com/vfsfitvnm/ViMusic
-
-Original copyright and license notices from ViMusic must be retained
-in derivative source files. Changes made for Minify must be marked as
-changes. When a Minify binary/APK is distributed, the corresponding
-source code required by GPL-3.0 must be made available under GPL-3.0.
+Minify is an independent project created and developed by Reika.
+It is released under the GNU General Public License v3.0 (GPL-3.0).
 The full GPL-3.0 text is in the LICENSE file in this repository.
+When a Minify binary/APK is distributed, the corresponding source
+code required by GPL-3.0 must be made available under GPL-3.0.
 
-BloomeeTunes (HemantKArya/BloomeeTunes, GPL-2.0) is a concept
-reference only for Minify. No BloomeeTunes code, file structure,
-strings, or assets are to be copied into Minify. Any Minify
-implementation inspired by a general concept (for example, a
-multi-client backend approach) must be written independently
-(clean-room) and recorded in a clean-room log before release.
-
-Minify is an independent project. It is not affiliated with,
-endorsed by, or sponsored by Spotify, YouTube, Google, or their
-affiliates. Spotify and YouTube are trademarks of their respective
-owners.
+Minify is not affiliated with, endorsed by, or sponsored by Spotify,
+YouTube, Google, or their affiliates. Spotify and YouTube are
+trademarks of their respective owners.

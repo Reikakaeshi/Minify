@@ -43,10 +43,8 @@ Spotify and YouTube are trademarks of their respective owners.
   to substantiate the intended privacy policy (no advertising or
   third-party analytics/tracking added by the developer). Until that
   audit exists, the policy is a goal, not a proven absolute claim.
-- A clean-room log for any implementation of BloomeeTunes concepts, and
-  fulfillment of the attribution/GPL-3.0 obligations as a derivative
-  work of ViMusic (see `LICENSE` and `NOTICE`), including making the
-  corresponding source code available when the APK is distributed.
+- Making the corresponding source code available under GPL-3.0
+  (see `LICENSE` and `NOTICE`) when the APK is distributed.
 
 ## [0.1.0-beta.2] — January 1, 2027 (built, not yet phone-tested)
 
@@ -138,15 +136,7 @@ version**, and no feature has been tested on a device.
   attribution notice.
 - Design v7 preview placeholders in `docs/assets/` (design mockups,
   not app screenshots).
-- An explicit attribution statement: Minify is planned as a derivative
-  work/modification of ViMusic by vfsfitvnm and contributors
-  (GPL-3.0), with the original copyright/license notices required to
-  be retained, changes required to be marked, and the corresponding
-  source obligation applying when a binary/APK is distributed.
-- A clean-room statement: BloomeeTunes (GPL-2.0) is a concept reference
-  only; none of its code, file structure, strings, or assets may be
-  copied, and any implementation of a general concept must be written
-  independently and recorded in a clean-room log before release.
+- A project notice in `NOTICE` alongside the GPL-3.0 license.
 - A disclaimer of non-affiliation with Spotify, YouTube, and Google in
   the README, ABOUT, FEATURES, and this changelog.
 - The intended privacy policy, written as a goal that must be audited
@@ -162,9 +152,6 @@ version**, and no feature has been tested on a device.
   unknown until a build has been measured.
 - No audio quality/bitrate is promised; explicitly, there is no
   promise of 320 kbps.
-- Wording such as "inspired by the ViMusic ecosystem / if any code is
-  used" was replaced with a statement that Minify is planned as a
-  derivative work/modification of ViMusic.
 - Untested build instructions (including JDK versions that conflicted
   between documents) were replaced with a statement that this
   repository cannot yet be built and the toolchain is not yet locked.

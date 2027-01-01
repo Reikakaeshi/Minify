@@ -96,28 +96,10 @@ Minify starts from a desire for a music player that:
   inspected, studied, and developed further in accordance with the
   license terms.
 
-## Roots and Attribution
-
-- **ViMusic** by [vfsfitvnm](https://github.com/vfsfitvnm/ViMusic) and
-  its contributors (GPL-3.0) — Minify is a **derivative
-  work/modification of ViMusic**, not merely "inspired by its
-  ecosystem." The original ViMusic copyright and license notices must
-  be retained in derivative files, changes made for Minify must be
-  marked, and when a Minify APK/binary is distributed, the
-  corresponding source code must be provided as required by GPL-3.0.
-  This documentation repository snapshot does not contain that
-  application code. Thank you to the ViMusic developers and
-  contributors.
-- **BloomeeTunes** by
-  [HemantKArya](https://github.com/HemantKArya/BloomeeTunes) (GPL-2.0)
-  — a **concept reference** only, for example the idea of a
-  multi-client backend. No BloomeeTunes code, file structure, strings,
-  or assets may be copied into Minify; any implementation must be
-  written independently on a **clean-room** basis and recorded in a
-  clean-room log before release.
+## License
 
 The full GPL-3.0 text is in [`../LICENSE`](../LICENSE), and the
-attribution notice is in [`../NOTICE`](../NOTICE).
+project notice is in [`../NOTICE`](../NOTICE).
 
 ## Privacy in One Paragraph
 

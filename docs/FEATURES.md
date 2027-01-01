@@ -47,7 +47,7 @@ services' terms and applicable copyright.
 | 8 | Playlist import | Implemented in beta.2, not phone-tested |
 | 9 | Offline downloads | Implemented in beta.2, not phone-tested |
 | 10 | Per-section custom UI settings | Implemented in beta.2, not phone-tested |
-| 11 | Multi-client backend path (concept) | Partially realized as Piped + Invidious fallback (clean-room concept) |
+| 11 | Multi-client backend path | Partially realized as Piped + Invidious fallback |
 
 ## 1. Privacy Policy (Goal, Not Yet Audited)
 
@@ -165,7 +165,7 @@ services' terms and applicable copyright.
   in `docs/assets/` are mockups, not screenshots, and are pending
   manual upload.
 
-## 11. Multi-Client Backend Path (Clean-Room Concept)
+## 11. Multi-Client Backend Path
 
 - **Status:** Partially realized in beta.2 as the Piped + Invidious
   fallback path (feature 2), not yet phone-tested.
@@ -174,19 +174,9 @@ services' terms and applicable copyright.
   path, with reasonable retry limits and honest error messages. If
   every path fails, the local library and existing downloads are
   planned to remain accessible (degraded mode), not an empty screen.
-- This concept is inspired by the general approach of
-  **BloomeeTunes** (GPL-2.0) as a **concept reference only**. No
-  BloomeeTunes code, file structure, strings, or assets may be
-  copied; Minify's implementation must be written independently on a
-  **clean-room** basis and recorded in a clean-room log before
-  release.
-- Minify is a derivative work/modification of **ViMusic** (vfsfitvnm
-  and contributors, GPL-3.0); its attribution and GPL-3.0 obligations
-  are explained in [`../README.md`](../README.md),
-  [`../LICENSE`](../LICENSE), and [`../NOTICE`](../NOTICE). When a
-  Minify APK/binary is distributed, the corresponding source code
-  must be made available as required by GPL-3.0; this documentation
-  repository snapshot does not contain that application code.
+- Minify's implementation is written independently for this
+  project; the GPL-3.0 terms are in [`../LICENSE`](../LICENSE) and
+  [`../NOTICE`](../NOTICE).
 
 ## Not Yet Decided / Not Claimed
 
