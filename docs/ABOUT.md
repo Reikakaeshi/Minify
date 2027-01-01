@@ -1,39 +1,67 @@
 # About Minify
 
-**Minify** is an Android music player project designed to be personal:
-each section of the app is planned to be customizable by its user, with
-an intended privacy policy of not adding advertising or third-party
-analytics/tracking by the developer. That policy is a project goal that
-must be substantiated through an audit of dependencies, the manifest,
-and contacted domains for every release — not a proven absolute claim,
-because the APK does not exist yet.
+**Minify** is an Android music player designed to be personal and
+customizable section by section, with an intended privacy policy of
+not adding advertising or third-party analytics/tracking by the
+developer. That policy remains a project goal that must be
+substantiated through an audit of dependencies, the manifest, and
+contacted domains for every release — not a proven absolute claim.
 
 The name "Minify" reflects its intent — to shrink away what is not
 needed and keep what matters: the music, the lyrics, and the feeling of
-ownership. "Lightweight" is a design goal, not a measurement result;
-APK size, audio quality, and bitrate are unknown and are not promised
-(including no promise of 320 kbps) until a build has been measured and
-tested.
+ownership. The measured beta.2 APK is 754,537 bytes (737 KiB); audio
+quality and bitrate depend on the source and are not promised
+(including no promise of 320 kbps).
 
-> **Current status:** design and preparation stage. The Minify APK
-> **has not been built and has not been released**; there is no official
-> file available to download, and no feature has been tested on a
-> device. The project's initial marker version is `0.1.0-beta.1`
-> (`versionCode 1`).
+> **Current status: `0.1.0-beta.2` has been built and measured, but it
+> has not yet been tested on a phone.** Treat it as an early test
+> build, not a stable release. There is **no GitHub release asset
+> yet** — the beta.2 APK is currently shared as an attachment in chat,
+> and publishing it as a GitHub release is still pending. Do not
+> download files claiming to be Minify from unofficial sources. If
+> `0.1.0-beta.1` is installed, **uninstall beta.1 first**, then install
+> beta.2. Some songs may fail to play because of YouTube PO-token
+> requirements on certain tracks/instances.
 
 ## Project Identity
 
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Marker version | `0.1.0-beta.1` |
-| Marker versionCode | `1` |
+| Version | `0.1.0-beta.2` |
 | Package name | `com.reikakaeshi.minify` |
-| Planned minimum Android version | Android 5.0 (Lollipop) — `minSdk 21` (untested; may change) |
-| Architectures under consideration | Universal, `arm64-v8a`, `armeabi-v7a`, `x86_64` (not final) |
-| Creation date | January 1, 2027 |
+| Minimum Android version | Android 5.0 (Lollipop) and above |
+| APK variant | Universal (single APK, no per-architecture split) |
+| APK size | 754,537 bytes (737 KiB) |
+| APK SHA-256 | `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6` |
+| Project creation date | January 1, 2027 |
 | License | GNU General Public License v3.0 (GPL-3.0) — full text in [`../LICENSE`](../LICENSE), attribution in [`../NOTICE`](../NOTICE) |
 | Developer | Reika |
+
+The images under `docs/assets/` (logo, wordmarks, and design v7
+previews) are pending manual upload, so image links in the README may
+not render until that upload is done. The design v7 images are
+mockups, not screenshots of the running application.
+
+## What Beta.2 Implements
+
+The following are implemented in the beta.2 build, but **none of them
+has been verified on a real phone yet**, so "implemented" must not be
+read as "proven to work on your device". The full feature map and its
+honest status are in [`FEATURES.md`](FEATURES.md):
+
+- Online streaming via public Piped instances, with Invidious
+  instances as a fallback path (availability is not promised for every
+  song; see the PO-token limitation above).
+- In-app video playback where the source provides a video.
+- Synchronized lyrics via LRCLIB when available for a track.
+- Downloads for offline playback, only for content the user has the
+  right to download and in accordance with the source service's terms.
+- Playlist import into the local library, custom albums and
+  playlists, and playlist renaming, stored locally.
+- Background playback with media notification controls.
+- Per-section custom UI for sections such as home, player, library,
+  and lyrics.
 
 ## Developer
 
@@ -46,10 +74,9 @@ Minify is created and developed by **Reika**.
 | Email | reikakaeshi@gmail.com |
 
 For questions, bug reports, or feature suggestions, email is the
-channel most certain to be read. When reporting a bug (once a beta
-release is available), include the Minify version, Android version,
-device model, and steps to reproduce the problem — screenshots help a
-great deal.
+channel most certain to be read. When reporting a bug, include the
+Minify version, Android version, device model, and steps to reproduce
+the problem — screenshots help a great deal.
 
 ## Why Minify Is Being Built
 
@@ -61,12 +88,10 @@ Minify starts from a desire for a music player that:
   claiming it as fact. Third-party source services remain subject to
   their own privacy policies.
 - **Is personal** — albums, playlists, and the appearance of each
-  section of the app are designed to be adjustable by the user,
-  including the concept of a lyrics background that scrolls along with
-  the song.
-- **Considers older devices** — `minSdk 21` is a planning target, not a
-  support promise, until a device-testing matrix and the final
-  dependencies substantiate it.
+  section of the app can be adjusted by the user.
+- **Considers older devices** — beta.2 targets Android 5.0 and above
+  as a universal APK, but this still needs confirmation through
+  on-device testing.
 - **Is open** — released under GPL-3.0 so its source code can be
   inspected, studied, and developed further in accordance with the
   license terms.
@@ -74,14 +99,14 @@ Minify starts from a desire for a music player that:
 ## Roots and Attribution
 
 - **ViMusic** by [vfsfitvnm](https://github.com/vfsfitvnm/ViMusic) and
-  its contributors (GPL-3.0) — Minify is **planned as a derivative
-  work/modification of ViMusic**. The original ViMusic copyright and
-  license notices must be retained in derivative files, changes made
-  for Minify must be marked, and distribution of a Minify APK/binary
-  must be accompanied by the corresponding source code as required by
-  GPL-3.0. A ViMusic playlist import path is planned so existing users
-  can bring their collections with them, but its format and success
-  have not been tested. Thank you to the ViMusic developers and
+  its contributors (GPL-3.0) — Minify is a **derivative
+  work/modification of ViMusic**, not merely "inspired by its
+  ecosystem." The original ViMusic copyright and license notices must
+  be retained in derivative files, changes made for Minify must be
+  marked, and when a Minify APK/binary is distributed, the
+  corresponding source code must be provided as required by GPL-3.0.
+  This documentation repository snapshot does not contain that
+  application code. Thank you to the ViMusic developers and
   contributors.
 - **BloomeeTunes** by
   [HemantKArya](https://github.com/HemantKArya/BloomeeTunes) (GPL-2.0)
@@ -98,26 +123,29 @@ attribution notice is in [`../NOTICE`](../NOTICE).
 
 The intended policy: Minify adds no advertising, analytics, or
 behavioral tracking by the developer, and playlists and settings are
-planned to stay on the user's device. This is not yet an audit result,
-however — neither the APK nor the final dependencies exist yet. If
-networking features are implemented, the app may need to contact
-content source services, cover-art/lyrics providers if enabled by the
-user, and the source service's authentication/token infrastructure;
-those third parties have their own privacy policies. Minify therefore
-does not make an absolute claim that no data is ever received by third
-parties.
+stored on the user's device. This is not yet an audit result,
+however. Beta.2's online features contact third-party services:
+public Piped/Invidious instances for search, streaming, and video,
+and LRCLIB for synchronized lyrics (a lyrics lookup may send
+title/artist/duration). Those third parties have their own privacy
+policies, and this document does **not** claim that they do not
+collect data under their own policies. An audit of transitive
+dependencies, merged-manifest permissions, and contacted domains is
+required before any wider release, with the results recorded in the
+changelog.
 
 ## Disclaimer
 
-Minify is an independent project and is **not affiliated with, endorsed
-by, or sponsored by Spotify, YouTube, Google, or their affiliates**.
-Spotify and YouTube are trademarks of their respective owners;
-references to them are made only for planned-compatibility context.
-Content that may eventually be played comes from third-party services
-and is subject to those services' terms and applicable copyright; use
-Minify responsibly and respect the rights of music creators. This
-software is provided "as is" without warranty of any kind, in
-accordance with GPL-3.0.
+Minify is an independent project and is **not affiliated with,
+endorsed by, or sponsored by Spotify, YouTube, Google, or their
+affiliates**. Spotify and YouTube are trademarks of their respective
+owners; references to those services are made only to explain
+compatibility or context. Content played through Minify comes from
+third-party services and is subject to those services' terms and
+applicable copyright; use Minify responsibly, only download and keep
+content you have the right to download, and respect the rights of
+music creators. This software is provided "as is" without warranty of
+any kind, in accordance with GPL-3.0.
 
 ## Related Documents
 
