@@ -4,13 +4,13 @@ This document is Minify's feature map: what is implemented in the
 current build, what is still planned, and how far each item has
 progressed.
 
-> **Honesty status:** Minify `0.1.0-beta.2` (`com.reikakaeshi.minify`,
-> Android 5.0+, universal APK, 754,537 bytes / 737 KiB, SHA-256
-> `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6`)
+> **Honesty status:** Minify `0.1.0-beta.4` (`com.reikakaeshi.minify`,
+> Android 5.0+, universal APK, 10,371,365 bytes / 9.9 MiB, SHA-256
+> `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a`)
 > has been built and measured, but it **has not yet been tested on a
 > phone**. There is no GitHub release asset yet — the APK is shared as
 > an attachment in chat, and publishing the release is pending. If
-> `0.1.0-beta.1` is installed, uninstall it before installing beta.2.
+> `0.1.0-beta.1` is installed, uninstall it before installing beta.4 (beta.4 installs over beta.2/beta.3).
 > Audio quality and bitrate depend on the source and are not promised
 > (including no promise of 320 kbps). Some songs may fail to play
 > because of YouTube PO-token requirements on certain
@@ -18,13 +18,13 @@ progressed.
 >
 > - **Planned** — on the feature map, not yet implemented.
 > - **In design** — the appearance/concept has been drawn (design v7).
-> - **Implemented in beta.2** — present in the beta.2 build, but not
+> - **Implemented in beta.4** — present in the beta.4 build, but not
 >   yet verified on a real phone.
 > - **Tested** — proven to work on a real device.
 >
 > A feature may only move to "Tested" status after it has genuinely
 > been proven on a device, not merely because its code has been
-> written. Nothing in beta.2 is "Tested" yet.
+> written. Nothing in beta.4 is "Tested" yet.
 
 Minify is an independent project and is **not affiliated with,
 endorsed by, or sponsored by Spotify, YouTube, Google, or their
@@ -38,15 +38,15 @@ services' terms and applicable copyright.
 | # | Feature | Status |
 |---|---|---|
 | 1 | Privacy policy: goal of no developer-created advertising/analytics | Policy (not yet audited) |
-| 2 | Online streaming via Piped / Invidious (search and playback) | Implemented in beta.2, not phone-tested |
-| 3 | Core player and background playback with media notifications | Implemented in beta.2, not phone-tested |
-| 4 | Synchronized lyrics via LRCLIB | Implemented in beta.2, not phone-tested |
+| 2 | Online streaming, on-device extraction first, Piped / Invidious fallback | Implemented in beta.4, not phone-tested |
+| 3 | Core player and background playback with media notifications | Implemented in beta.4, not phone-tested |
+| 4 | Synchronized lyrics via LRCLIB | Implemented in beta.4, not phone-tested |
 | 5 | Scrolling lyrics background | In design |
-| 6 | In-app video playback | Implemented in beta.2, not phone-tested |
-| 7 | Custom albums and playlists, playlist renaming | Implemented in beta.2, not phone-tested |
-| 8 | Playlist import | Implemented in beta.2, not phone-tested |
-| 9 | Offline downloads | Implemented in beta.2, not phone-tested |
-| 10 | Per-section custom UI settings | Implemented in beta.2, not phone-tested |
+| 6 | In-app video playback | Implemented in beta.4, not phone-tested |
+| 7 | Custom albums and playlists, playlist renaming | Implemented in beta.4, not phone-tested |
+| 8 | Playlist import | Implemented in beta.4, not phone-tested |
+| 9 | Offline downloads | Implemented in beta.4, not phone-tested |
+| 10 | Per-section custom UI settings | Implemented in beta.4, not phone-tested |
 | 11 | Multi-client backend path | Partially realized as Piped + Invidious fallback |
 
 ## 1. Privacy Policy (Goal, Not Yet Audited)
@@ -56,7 +56,7 @@ services' terms and applicable copyright.
 - Project goal: do not add advertising, analytics SDKs, or behavioral
   tracking by the developer; playlists, settings, and preferences are
   stored locally on the device.
-- Beta.2's online features contact third-party services: public
+- Beta.4's online features contact third-party services: public
   Piped/Invidious instances for search, streaming, and video, and
   LRCLIB for synchronized lyrics (a lyrics lookup may send
   title/artist/duration). Those third parties may receive request
@@ -67,12 +67,14 @@ services' terms and applicable copyright.
   the results recorded in the release changelog. Without that audit,
   the policy above must not be marketed as proven fact.
 
-## 2. Online Streaming via Piped / Invidious
+## 2. Online Streaming (On-Device Extraction First)
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
-- Search and playback use public Piped instances, with Invidious
-  instances as a fallback path, so playback does not depend on a
-  single instance.
+- **Status:** Implemented in beta.4, not yet phone-tested.
+- Stream resolution runs on the device first using the
+  NewPipeExtractor library (GPL-3.0, credited in `../NOTICE`), so
+  playback uses the user's own connection; public Piped instances
+  provide search and Piped/Invidious stream paths remain fallbacks.
+  Playback uses ExoPlayer with a 128 MB stream cache.
 - Availability depends on those third-party instances and on the
   source service's terms; it is **not promised** for every song.
 - **Known limitation (PO-token):** YouTube increasingly requires a PO
@@ -85,16 +87,16 @@ services' terms and applicable copyright.
 
 ## 3. Core Player and Background Playback
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Playback continues in the background with media notification
   controls.
-- Beta.2 targets Android 5.0 and above as a universal APK; install
+- Beta.4 targets Android 5.0 and above as a universal APK; install
   and playback still need on-device confirmation. If beta.1 is
-  installed, uninstall it before installing beta.2.
+  installed, uninstall it before installing beta.4 (beta.4 installs over beta.2/beta.3).
 
 ## 4. Synchronized Lyrics via LRCLIB
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Synced lyrics are fetched from LRCLIB when available for a track and
   follow the playback position.
 - Availability and accuracy for any given song are not promised.
@@ -109,7 +111,7 @@ services' terms and applicable copyright.
 ## 5. Scrolling Lyrics Background
 
 - **Status:** In design; depends on synchronized-lyrics availability
-  (feature 4). This is not claimed as implemented in beta.2.
+  (feature 4). This is not claimed as implemented in beta.4.
 - Concept: the lyrics become a living part of the player screen's
   background and move along with the song, blending with the
   background effects, with lines already passed shown dimmer or
@@ -120,7 +122,7 @@ services' terms and applicable copyright.
 
 ## 6. In-App Video Playback
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Play a song's accompanying video from within the app where the
   source provides one.
 - Video availability, quality, and data usage depend on the source
@@ -128,7 +130,7 @@ services' terms and applicable copyright.
 
 ## 7. Custom Albums and Playlists, Playlist Renaming
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Custom albums and playlists and playlist renaming are stored
   locally on the device.
 - Playlist loss during updates must be prevented and tested before
@@ -136,7 +138,7 @@ services' terms and applicable copyright.
 
 ## 8. Playlist Import
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Import existing playlists into Minify's local library.
 - Songs with no match found must be reported as they are. Import
   files are untrusted input and must be validated; a failed import
@@ -145,7 +147,7 @@ services' terms and applicable copyright.
 
 ## 9. Offline Downloads
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - Download audio for offline playback, only for content the user has
   the right to download and in accordance with the source service's
   terms and creators' copyright. This feature is not marketed as a
@@ -155,20 +157,20 @@ services' terms and applicable copyright.
 
 ## 10. Per-Section Custom UI Settings
 
-- **Status:** Implemented in beta.2, not yet phone-tested.
+- **Status:** Implemented in beta.4, not yet phone-tested.
 - The appearance of sections such as home, player, library, and
   lyrics can be customized separately.
 - Corrupted settings must not prevent the app from opening; this
   still needs on-device confirmation.
 - Minify's visual identity must remain its own; Spotify's or any
   other third party's assets/icons are not used. The design v7 images
-  in `docs/assets/` are mockups, not screenshots, and are pending
-  manual upload.
+  in `docs/assets/` are SVG-embedded mockups, not screenshots.
 
 ## 11. Multi-Client Backend Path
 
-- **Status:** Partially realized in beta.2 as the Piped + Invidious
-  fallback path (feature 2), not yet phone-tested.
+- **Status:** Partially realized in beta.4 as on-device extraction
+  first with Piped + Invidious fallback paths (feature 2), not yet
+  phone-tested.
 - General idea: the app does not depend on a single client path; if
   one path runs into trouble, the app can switch to another available
   path, with reasonable retry limits and honest error messages. If

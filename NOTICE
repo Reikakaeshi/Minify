@@ -10,3 +10,11 @@ code required by GPL-3.0 must be made available under GPL-3.0.
 Minify is not affiliated with, endorsed by, or sponsored by Spotify,
 YouTube, Google, or their affiliates. Spotify and YouTube are
 trademarks of their respective owners.
+
+Third-party libraries used by Minify (beta.4):
+- NewPipeExtractor v0.27.3 (Team NewPipe) — GPL-3.0-or-later.
+  On-device stream extraction. https://github.com/TeamNewPipe/NewPipeExtractor
+- ExoPlayer 2.19.1, AndroidX AppCompat/Material/RecyclerView/CardView,
+  Glide 4.15.1, OkHttp 4.11.0 — Apache License 2.0.
+Concept references only (no code copied): ViMusic and BloomeeTunes
+informed the feature direction; Minify's own code is original.

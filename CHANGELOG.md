@@ -8,7 +8,7 @@ and version numbering follows [Semantic Versioning](https://semver.org/)
 with a pre-release label (for example, `-beta.1`) while the app is not
 yet stable.
 
-> Honesty note: `0.1.0-beta.2` has been built and measured, but it has
+> Honesty note: `0.1.0-beta.4` has been built and measured, but it has
 > **not yet been tested on a phone**, and it is not yet published as a
 > GitHub release asset (the APK is currently shared as an attachment in
 > chat; release pending). Implemented features must not be read as
@@ -24,16 +24,14 @@ Spotify and YouTube are trademarks of their respective owners.
 
 ### Planned
 
-- On-phone testing of `0.1.0-beta.2`: install (after uninstalling
-  beta.1), search, Piped/Invidious streaming, video, LRCLIB lyrics
+- On-phone testing of `0.1.0-beta.4`: install (over beta.2/beta.3;
+  uninstall beta.1 first), search, on-device-extraction streaming, video, LRCLIB lyrics
   sync, downloads, playlist import, background playback, and
   per-section customization.
 - Reducing PO-token playback failures, with honest per-track/instance
   error messages when a song cannot play.
-- Publishing the beta.2 APK as a GitHub release asset (currently shared
-  as a chat attachment only) and manually uploading the PNG files under
-  `docs/assets/` (logo, wordmarks, design previews), which could not be
-  pushed through the connector used for the text files.
+- Publishing the beta.4 APK (10,371,365 bytes / 9.9 MiB) as a GitHub
+  release asset (currently shared as a chat attachment only).
 - Replacing design v7 mockups with real screenshots from the tested
   build.
 
@@ -45,6 +43,25 @@ Spotify and YouTube are trademarks of their respective owners.
   audit exists, the policy is a goal, not a proven absolute claim.
 - Making the corresponding source code available under GPL-3.0
   (see `LICENSE` and `NOTICE`) when the APK is distributed.
+
+## [0.1.0-beta.4] — January 1, 2027 (built, not yet phone-tested)
+
+- Mature Gradle build (Gradle 8.7 / AGP 8.5.2): **10,371,365 bytes
+  (9.9 MiB)** universal APK, Android 5.0+, same signing key as
+  beta.2/beta.3 (installs over them), SHA-256
+  `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a`.
+- Size is real library weight, not padding: ExoPlayer
+  (core/HLS/DASH/SmoothStreaming/RTSP/UI/media-session/OkHttp),
+  NewPipeExtractor v0.27.3 for on-device stream extraction,
+  OkHttp, Glide cover-art cache, AppCompat/Material UI.
+- Streaming path changed: on-device extraction first (user's own
+  connection), Piped/Invidious only as fallback — public instances
+  were verified bot-blocked (LOGIN_REQUIRED) for streams while
+  search and LRCLIB lyrics still responded.
+- Launcher icon fixed in beta.3 (separate adaptive foreground/
+  monochrome, all densities, round icon) and carried into beta.4.
+- Honesty note: not yet verified on a real phone; on-device
+  extraction still needs on-phone confirmation.
 
 ## [0.1.0-beta.2] — January 1, 2027 (built, not yet phone-tested)
 
@@ -104,9 +121,8 @@ Do not download files claiming to be Minify from unofficial sources.
 - **No GitHub release asset yet** — the APK is attached in chat only,
   and the release is pending, so there is no official download link in
   this repository yet.
-- The PNG files under `docs/assets/` (logo, wordmarks, design v7
-  previews) still need a manual upload, so README images may not render
-  until then.
+- Repository images are provided as SVG files under `docs/assets/`
+  with the logo, wordmarks, and design v7 previews embedded.
 
 ## [0.1.0-beta.1] — January 1, 2027 (initial project milestone, not a release)
 

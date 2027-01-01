@@ -1,49 +1,47 @@
 <p align="center">
-  <img src="docs/assets/minify-icon.png" alt="Minify logo" width="200">
+  <img src="docs/assets/minify-icon.svg" alt="Minify logo" width="200">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/minify-wordmark-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/minify-wordmark-light.png">
-    <img src="docs/assets/minify-wordmark-light.png" alt="minify" width="150">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/minify-wordmark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/minify-wordmark-light.svg">
+    <img src="docs/assets/minify-wordmark-light.svg" alt="minify" width="150">
   </picture>
 </p>
 
 <p align="center"><strong>An Android music player designed to be personal and customizable section by section.</strong></p>
 
 <p align="center">
-  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.2</code> · Android 5.0+ · universal APK · GPL-3.0
+  <code>com.reikakaeshi.minify</code> · <code>0.1.0-beta.4</code> · Android 5.0+ · universal APK · GPL-3.0
 </p>
 
-> ⚠️ **Current status: `0.1.0-beta.2` has been built, but it has not yet
+> ⚠️ **Current status: `0.1.0-beta.4` has been built, but it has not yet
 > been tested on a phone.** Treat it as an early test build, not a stable
 > release. Some songs may fail to play because of YouTube PO-token
 > requirements on certain tracks/instances (see Known Limitations).
 >
-> **Download:** there is **no GitHub release asset yet** — the beta.2 APK
+> **Download:** there is **no GitHub release asset yet** — the beta.4 APK
 > is currently shared as an attachment in chat, and publishing it as a
 > GitHub release is still pending. Do not download files claiming to be
 > Minify from unofficial sources.
 >
-> **Upgrading:** if `0.1.0-beta.1` is installed, **uninstall beta.1
-> first**, then install beta.2.
+> **Upgrading:** beta.4 is signed with the same key as beta.2/beta.3 and installs
+> over them; if `0.1.0-beta.1` is installed, **uninstall beta.1
+> first**.
 >
-> **Images:** the PNG files under `docs/assets/` (logo, wordmarks, and
-> design previews) are pending manual upload, so the images referenced
-> in this README may not render until that upload is done.
 
 ## Project Information
 
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Version | `0.1.0-beta.2` |
+| Version | `0.1.0-beta.4` |
 | Package name | `com.reikakaeshi.minify` |
 | Minimum Android version | Android 5.0 (Lollipop) and above |
 | APK variant | Universal (single APK, no per-architecture split) |
-| APK size | 754,537 bytes (737 KiB) |
-| APK SHA-256 | `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6` |
+| APK size | 10,371,365 bytes (9.9 MiB) |
+| APK SHA-256 | `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a` |
 | Project creation date | January 1, 2027 |
 | License | GNU General Public License v3.0 (GPL-3.0) — full text in [`LICENSE`](LICENSE), attribution in [`NOTICE`](NOTICE) |
 | Developer | Reika |
@@ -52,27 +50,30 @@
 
 The images below are **design v7 mockups**, not screenshots of the
 running application. The final appearance may change during development.
-These PNG files are pending manual upload to `docs/assets/`.
 
 | Design v7 — Sheet 1 | Design v7 — Sheet 2 |
 |---|---|
-| ![Minify design v7, sheet 1](docs/assets/design-v7-1.png) | ![Minify design v7, sheet 2](docs/assets/design-v7-2.png) |
+| ![Minify design v7, sheet 1](docs/assets/design-v7-1.svg) | ![Minify design v7, sheet 2](docs/assets/design-v7-2.svg) |
 
-Once beta.2 has been tested on a phone, these placeholders are planned
+Once beta.4 has been tested on a phone, these placeholders are planned
 to be replaced with real screenshots.
 
-## Features in Beta.2
+## Features in Beta.4
 
 The feature map and its honest status are documented in
 [`docs/FEATURES.md`](docs/FEATURES.md). The following are implemented in
-the beta.2 build, but **none of them has been verified on a real phone
+the beta.4 build, but **none of them has been verified on a real phone
 yet**, so "implemented" must not be read as "proven to work on your
 device":
 
-- **Online streaming via Piped / Invidious** — search and playback use
-  public Piped instances with Invidious instances as a fallback path, so
-  playback does not depend on a single instance. Availability depends on
-  those third-party instances and on the source service's terms; it is
+- **Online streaming, on-device extraction first** — stream resolution
+  runs on the device itself using the NewPipeExtractor library
+  (GPL-3.0, credited in [`NOTICE`](NOTICE)), so playback uses the
+  user's own connection instead of depending on public instances whose
+  IPs are bot-blocked; public Piped instances (search) and
+  Piped/Invidious stream paths remain as fallbacks. Playback uses
+  ExoPlayer (progressive/HLS/DASH) with a 128 MB stream cache.
+  Availability still depends on the source service's terms and is
   **not promised** for every song (see the PO-token limitation below).
 - **Video** — play a song's accompanying video from within the app
   where the source provides one.
@@ -102,7 +103,7 @@ device":
 
 ## Known Limitations
 
-- **Not yet phone-tested.** Beta.2 was built and measured, but has not
+- **Not yet phone-tested.** Beta.4 was built and measured, but has not
   yet been installed and verified on a real phone. Installation,
   playback, video, lyrics sync, downloads, import, background playback,
   and customization all still need on-device confirmation.
@@ -110,38 +111,36 @@ device":
   requires a PO token for certain tracks/clients; when an instance
   cannot satisfy that requirement, affected songs will fail even though
   search and other songs work. This is a known, honest limitation of
-  beta.2, not a guarantee that every track plays.
+  beta.4, not a guarantee that every track plays.
 - **No GitHub release yet.** The APK is shared as a chat attachment for
   now; a GitHub release asset is pending, so there is no official
   download link in this repository yet.
-- **Repository images pending.** The PNG assets in `docs/assets/` still
-  need a manual upload; image links in this README may appear broken
-  until then.
 - Stream/download quality and bitrate depend on the source instance and
   are not promised.
 
 ## Installation
 
-1. If `0.1.0-beta.1` is installed, **uninstall it first**.
-2. Get the beta.2 APK from the chat attachment shared by the developer
+1. Beta.4 installs over beta.2/beta.3 (same signing key). If
+   `0.1.0-beta.1` is installed, **uninstall it first**.
+2. Get the beta.4 APK from the chat attachment shared by the developer
    (GitHub release pending — there is no official download link yet).
 3. Optionally verify the file before installing: it should be
-   **754,537 bytes (737 KiB)** with SHA-256
-   `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6`.
+   **10,371,365 bytes (9.9 MiB)** with SHA-256
+   `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a`.
 4. Install it on a device running **Android 5.0 or above**. The APK is
    universal, so there is no architecture variant to choose.
 
-Because beta.2 has not yet been tested on a phone, please report what
+Because beta.4 has not yet been tested on a phone, please report what
 actually happens on your device (Android version, device model, and the
 exact error or screenshot) instead of assuming a feature works.
 
 ## APK Size
 
-Measured from the actual beta.2 build:
+Measured from the actual beta.4 build:
 
 | Variant | Size | SHA-256 |
 |---|---|---|
-| Universal (`0.1.0-beta.2`) | 754,537 bytes (737 KiB) | `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6` |
+| Universal (`0.1.0-beta.4`) | 10,371,365 bytes (9.9 MiB) | `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a` |
 
 ## Building
 
@@ -158,7 +157,7 @@ Never commit a keystore, password, or any credential to the repository.
   tracking by the developer.
 - Project goal: store playlists, settings, and preferences locally on
   the device.
-- Beta.2's online features contact third-party services: public
+- Beta.4's online features contact third-party services: public
   Piped/Invidious instances for search/streaming/video, and LRCLIB for
   synchronized lyrics (a lyrics lookup may send title/artist/duration).
   Those third parties have their own privacy policies, and this
@@ -173,13 +172,13 @@ Never commit a keystore, password, or any credential to the repository.
 
 The roadmap is a direction, not a schedule or a release promise:
 
-1. Test beta.2 on a real phone: install (after uninstalling beta.1),
+1. Test beta.4 on a real phone: install (over beta.2/beta.3; uninstall beta.1 first),
    search, streaming, video, LRCLIB lyrics sync, download, import,
    background playback, and per-section customization.
 2. Reduce PO-token playback failures and make failure messages honest
    per track/instance.
-3. Upload the `docs/assets/` PNG files and publish the APK as a GitHub
-   release asset with its measured size and SHA-256.
+3. Publish the APK as a GitHub release asset with its measured size
+   and SHA-256.
 4. Replace design mockups with real screenshots from the tested build.
 5. Complete the privacy/dependency audit and record it in the
    changelog before any wider release.

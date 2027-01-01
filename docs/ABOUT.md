@@ -9,18 +9,18 @@ contacted domains for every release — not a proven absolute claim.
 
 The name "Minify" reflects its intent — to shrink away what is not
 needed and keep what matters: the music, the lyrics, and the feeling of
-ownership. The measured beta.2 APK is 754,537 bytes (737 KiB); audio
+ownership. The measured beta.4 APK is 10,371,365 bytes (9.9 MiB); audio
 quality and bitrate depend on the source and are not promised
 (including no promise of 320 kbps).
 
-> **Current status: `0.1.0-beta.2` has been built and measured, but it
+> **Current status: `0.1.0-beta.4` has been built and measured, but it
 > has not yet been tested on a phone.** Treat it as an early test
 > build, not a stable release. There is **no GitHub release asset
-> yet** — the beta.2 APK is currently shared as an attachment in chat,
+> yet** — the beta.4 APK is currently shared as an attachment in chat,
 > and publishing it as a GitHub release is still pending. Do not
 > download files claiming to be Minify from unofficial sources. If
-> `0.1.0-beta.1` is installed, **uninstall beta.1 first**, then install
-> beta.2. Some songs may fail to play because of YouTube PO-token
+> `0.1.0-beta.1` is installed, **uninstall beta.1 first**; beta.4 installs over
+> beta.2/beta.3. Some songs may fail to play because of YouTube PO-token
 > requirements on certain tracks/instances.
 
 ## Project Identity
@@ -28,31 +28,33 @@ quality and bitrate depend on the source and are not promised
 | Item | Details |
 |---|---|
 | App name | Minify |
-| Version | `0.1.0-beta.2` |
+| Version | `0.1.0-beta.4` |
 | Package name | `com.reikakaeshi.minify` |
 | Minimum Android version | Android 5.0 (Lollipop) and above |
 | APK variant | Universal (single APK, no per-architecture split) |
-| APK size | 754,537 bytes (737 KiB) |
-| APK SHA-256 | `122f0b3932a838c4cbdb8f9fabdd873217b64c47bd9ac3c441e88fa63969e4c6` |
+| APK size | 10,371,365 bytes (9.9 MiB) |
+| APK SHA-256 | `b4aa74e08c7058c0a61854d867e72fb77a46e47ca610f0a480039bba1707840a` |
 | Project creation date | January 1, 2027 |
 | License | GNU General Public License v3.0 (GPL-3.0) — full text in [`../LICENSE`](../LICENSE), attribution in [`../NOTICE`](../NOTICE) |
 | Developer | Reika |
 
-The images under `docs/assets/` (logo, wordmarks, and design v7
-previews) are pending manual upload, so image links in the README may
-not render until that upload is done. The design v7 images are
-mockups, not screenshots of the running application.
+The images under `docs/assets/` are SVG files with the logo,
+wordmarks, and design v7 previews embedded, so they render directly
+in this repository. The design v7 images are mockups, not screenshots
+of the running application.
 
-## What Beta.2 Implements
+## What Beta.4 Implements
 
-The following are implemented in the beta.2 build, but **none of them
+The following are implemented in the beta.4 build, but **none of them
 has been verified on a real phone yet**, so "implemented" must not be
 read as "proven to work on your device". The full feature map and its
 honest status are in [`FEATURES.md`](FEATURES.md):
 
-- Online streaming via public Piped instances, with Invidious
-  instances as a fallback path (availability is not promised for every
-  song; see the PO-token limitation above).
+- Online streaming with on-device extraction first (NewPipeExtractor,
+  credited in `NOTICE`), public Piped search, and Piped/Invidious
+  stream paths as fallbacks (availability is not promised for every
+  song; see the PO-token limitation above). ExoPlayer playback with a
+  128 MB stream cache.
 - In-app video playback where the source provides a video.
 - Synchronized lyrics via LRCLIB when available for a track.
 - Downloads for offline playback, only for content the user has the
@@ -89,7 +91,7 @@ Minify starts from a desire for a music player that:
   their own privacy policies.
 - **Is personal** — albums, playlists, and the appearance of each
   section of the app can be adjusted by the user.
-- **Considers older devices** — beta.2 targets Android 5.0 and above
+- **Considers older devices** — beta.4 targets Android 5.0 and above
   as a universal APK, but this still needs confirmation through
   on-device testing.
 - **Is open** — released under GPL-3.0 so its source code can be
@@ -106,7 +108,7 @@ project notice is in [`../NOTICE`](../NOTICE).
 The intended policy: Minify adds no advertising, analytics, or
 behavioral tracking by the developer, and playlists and settings are
 stored on the user's device. This is not yet an audit result,
-however. Beta.2's online features contact third-party services:
+however. Beta.4's online features contact third-party services:
 public Piped/Invidious instances for search, streaming, and video,
 and LRCLIB for synchronized lyrics (a lyrics lookup may send
 title/artist/duration). Those third parties have their own privacy
