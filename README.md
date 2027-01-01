@@ -3,11 +3,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/minify-wordmark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/minify-wordmark-light.svg">
-    <img src="docs/assets/minify-wordmark-light.svg" alt="minify" width="150">
-  </picture>
+  <img src="docs/assets/minify-wordmark.svg" alt="minify" width="150">
 </p>
 
 <p align="center"><strong>An Android music player designed to be personal and customizable section by section.</strong></p>
